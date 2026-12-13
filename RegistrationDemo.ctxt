@@ -1,0 +1,7 @@
+#BlueJ class context
+#Sat Dec 12 18:07:34 PST 2026
+comment0.target=RegistrationDemo
+comment0.text=\r\n Driver for the car owner, citizen, and registration methods.\r\n\r\n @author Jacob Ricketts\r\n @version 1.0\r\n @since 12/10/2026\r\n
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+numComments=2

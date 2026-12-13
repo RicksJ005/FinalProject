@@ -1,0 +1,23 @@
+#BlueJ class context
+#Sat Dec 12 18:07:36 PST 2026
+comment0.target=RegistrationsMethods
+comment0.text=\r\n Registration methods can set the file name of the registration csv, where to output its data, processes text, and can find out who has expired and near due registration\r\n\r\n @author Jacob Ricketts\r\n @version 1.0\r\n @since 12/10/2026\r\n
+comment1.target=void setFileNames()
+comment1.text=\r\n Allows user to enter the path to the registration file and which file to output the data to.\r\n
+comment2.target=int getArraySize()
+comment2.text=\r\n Gets the size of the array\r\n \r\n @return the size of the array.\r\n @throws IOException if the input file cannot be opened\r\n
+comment3.params=inArray
+comment3.target=void processTextToArray(CarOwner[])
+comment3.text=\r\n Processes the csv into an array, with integer values for the month and year\r\n \r\n @param inArray the array to fill with car owners\r\n @throws IOException if the input file cannot be opened\r\n
+comment4.params=inMsg inArray
+comment4.target=void printArrayToFile(java.lang.String, CarOwner[])
+comment4.text=\r\n Prints the array to the output file, with a heading and owners\r\n \r\n @param inMsg the heading\r\n @param inArray the owners to print\r\n
+comment5.params=inArray
+comment5.target=CarOwner[] flagOverdueOwners(CarOwner[])
+comment5.text=\r\n Finds owners whose registration are over 12 months old.\r\n \r\n @param inArray the array to check\r\n @return the owners with expired registrations\r\n
+comment6.params=inArray
+comment6.target=CarOwner[] flagAlmostDueOwners(CarOwner[])
+comment6.text=\r\n Finds owners whose registrations are 10 through 12 months old\r\n \r\n @param inArray the array to check\r\n @return the owners whose registrationsare near due\r\n
+comment7.target=java.lang.String getOutputFileName()
+comment7.text=\r\n Gets the path selected for the output.\r\n \r\n @return the path to the output file.\r\n
+numComments=8

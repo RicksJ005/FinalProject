@@ -1,0 +1,27 @@
+#BlueJ class context
+#Sat Dec 12 18:07:36 PST 2026
+comment0.target=CarOwner
+comment0.text=\r\n This class creates a car owner, who is a citizen ( an extension of the citizen class), with info on their name, license, and month and year of registration\r\n\r\n @author Jacob Ricketts\r\n @version 1.0\r\n @since 12/10/2026\r\n
+comment1.target=CarOwner()
+comment1.text=\r\n Constructor for the CarOwner objects, calls on its parent and this will set the license as N/A, and month and year as 0\r\n
+comment2.params=inFirst inLast inLicense inMonth inYear
+comment2.target=CarOwner(java.lang.String, java.lang.String, java.lang.String, int, int)
+comment2.text=\r\n Constructor for the car owner with inputted parameters.\r\n \r\n @param inFirst the person's first name\r\n @param inLast the person's last name\r\n @param inLicense the person's drivers license\r\n @param inMonth the person's registration month;\r\n @param inYear the person's registration year;\r\n
+comment3.params=inLicense
+comment3.target=void setLicense(java.lang.String)
+comment3.text=\r\n Sets the license number\r\n \r\n @param inLicense their license number\r\n
+comment4.target=java.lang.String getLicense()
+comment4.text=\r\n Returns the person's license number\r\n \r\n @return their license number\r\n
+comment5.params=inMonth
+comment5.target=void setMonth(int)
+comment5.text=\r\n Sets the person's registration month\r\n \r\n @return their registration month\r\n
+comment6.target=int getMonth()
+comment6.text=\r\n Returns the registration month\r\n \r\n @return the registration month\r\n
+comment7.params=inYear
+comment7.target=void setYear(int)
+comment7.text=\r\n Sets the year of registration\r\n \r\n @return the registration year\r\n
+comment8.target=int getYear()
+comment8.text=\r\n Returns the year of registration\r\n \r\n @return the registration year\r\n
+comment9.target=java.lang.String toString()
+comment9.text=\r\n Returns the car owner's name and info\r\n \r\n @reutrn the car owner's name, license, + month and year of registration\r\n
+numComments=10

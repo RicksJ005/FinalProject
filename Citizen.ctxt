@@ -1,0 +1,22 @@
+#BlueJ class context
+#Sat Dec 12 18:07:35 PST 2026
+comment0.target=Citizen
+comment0.text=\r\n This is the citizen class which creates a citizen\r\n\r\n @author Jacob Ricketts\r\n @version 1.0\r\n @since 12/10/2026\r\n
+comment1.target=Citizen()
+comment1.text=\r\n Constructor for the citizen class with default constructors of no name for the first and last\r\n
+comment2.params=inFirst inLast
+comment2.target=Citizen(java.lang.String, java.lang.String)
+comment2.text=\r\n Constructor for the citizen class which takes in a name and last name;\r\n @param inFirst the first name\r\n @param inLast the last name\r\n
+comment3.params=inFirst
+comment3.target=void setFirstName(java.lang.String)
+comment3.text=\r\n Setter for the first name\r\n @param inFirst the name to set as the first name\r\n
+comment4.target=java.lang.String getFirstName()
+comment4.text=\r\n Returns the first name\r\n \r\n @return the person's last name\r\n
+comment5.params=inLast
+comment5.target=void setLastName(java.lang.String)
+comment5.text=\r\n Sets the person's last name\r\n \r\n @param inlast the person's last name to be set\r\n
+comment6.target=java.lang.String getLastName()
+comment6.text=\r\n Returns the person's last name\r\n \r\n @return the person's last name\r\n
+comment7.target=java.lang.String toString()
+comment7.text=\r\n Returns the person's first and last name\r\n \r\n @return the person's first and last name.\r\n
+numComments=8
